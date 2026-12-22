@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/aicore8/ai-pedscale/compare/v0.1.6...v0.1.7) (2026-12-22)
+
+
+### Documentation
+
+* **rules:** match the note to the current code ([6fa7ed5](https://github.com/aicore8/ai-pedscale/commit/6fa7ed5251a6f844b9703f320957bbf59ae918d2))
+
 ## [0.1.6](https://github.com/aicore8/ai-pedscale/compare/v0.1.5...v0.1.6) (2026-11-18)
 
 
